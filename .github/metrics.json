@@ -1,0 +1,29 @@
+{
+  "coverage": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "testSeconds": 0.1,
+  "lintWarnings": 0,
+  "vulnerabilities": 0,
+  "size": {
+    "bytes": 48241,
+    "ceiling": 163956,
+    "comparables": [
+      {
+        "name": "connect-mongo",
+        "version": "6.0.0",
+        "bytes": 143664,
+        "why": "Keeps sessions in MongoDB."
+      },
+      {
+        "name": "@keyv/mongo",
+        "version": "6.2.0",
+        "bytes": 118667,
+        "why": "A MongoDB storage behind a common interface."
+      }
+    ]
+  }
+}
